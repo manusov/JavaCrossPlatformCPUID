@@ -1,3 +1,19 @@
+CPUID v3.06.35 (December, 2, 2026).
+Added new INTEL virtual feature.
+----------------------------------------------------------------------------------------------------
+Function  | Sub f. | Reg. | Bit(s) | Comment
+----------------------------------------------------------------------------------------------------
+00000007     1       ECX     6       MTT-TD, Memory tagging technology enabled for trust domain.
+----------------------------------------------------------------------------------------------------
+Data source:
+Intel Trust Domain Extensions (Intel TDX) Module
+Base Architecture Specification.
+348549-009US.
+2026-11-01.
+intel-tdx-module-base-spec-348549009.change-marks.pdf
+
+
+
 CPUID v3.06.34 (November, 17, 2026).
 Added new INTEL features.
 ------------------------------------------------------------------------------------------------

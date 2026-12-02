@@ -168,7 +168,7 @@ private final static String[][] DECODER_ECX_SUBFUNCTION_1 =
       { "x"            , "Reserved" } ,
       { "SIPI64"       , "64-bit startup interprocessor interrupt"        } ,   // bit 4
       { "MSR-IMM"      , "Immediate form of RDMSR, WRMSRNS instructions"  } ,   // bit 5
-      { "x"            , "Reserved" } ,
+      { "MTT-TD"       , "Memory tagging technology enabled for trust domain" } , // bit 6
       { "x"            , "Reserved" } ,
       { "SOC CAP"      , "SOC capabilities MSR" } ,  // bit 8
       { "x"            , "Reserved" } ,
