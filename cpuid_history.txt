@@ -1,3 +1,23 @@
+CPUID v3.06.36 (December, 3, 2026).
+Added new AMD hypervisor features.
+------------------------------------------------------------------------------------------
+Function  | Sub f. | Reg. | Bit(s) | Comment
+------------------------------------------------------------------------------------------
+80000024h    0       ECX     21      EXTATT , Extended attestation report.
+80000024h    0       ECX     23      PTX    , Platform TCB extension.
+80000024h    0       ECX     25      TLBBI  , TLB bug indicator CPUID 80000021h EAX[4].
+80000024h    0       ECX     28      SNPGCI , SNP get command info host command.
+80000024h    0       ECX     29      INSRMP , RMP init with non-segmented RMP.
+80000024h    0       ECX     30      ISGRMP , RMP init with segmented RMP.
+------------------------------------------------------------------------------------------
+Data source:
+AMD SEV Secure Nested Paging Firmware ABI Specification.
+Publication Number: 56860  Revision: 1.60.
+Date: Nov 2026.
+56860_PUB_1.60_SEV_SNP.pdf
+
+
+
 CPUID v3.06.35 (December, 2, 2026).
 Added new INTEL virtual feature.
 ----------------------------------------------------------------------------------------------------

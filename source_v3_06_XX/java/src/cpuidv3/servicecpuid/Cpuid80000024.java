@@ -52,16 +52,16 @@ private final static String[][] DECODER_ECX_SUBFUNCTION_0 =
       { "PKITR"    , "Public key infrastructure transfer"       } ,
       { "ETCB"     , "Extended trusted computing base"          } ,
       { "GETINFO"  , "Get TPM info host command"                } ,
-      { "x"        , "Reserved" } ,   // bit 21 reserved
+      { "EXTATT"   , "Extended attestation report" } ,   // bit 21
       { "PGSWAP"   , "Page swap disable guest policy"           } ,
-      { "x"        , "Reserved" } ,   // bit 23 reserved
+      { "PTX"      , "Platform TCB extension" } ,        // bit 23
       { "x"        , "Reserved" } ,   // bit 24 reserved
-      { "x"        , "Reserved" } ,   // bit 25 reserved
+      { "TLBBI"    , "TLB bug indicator CPUID 80000021h EAX[4]" } ,   // bit 25
       { "x"        , "Reserved" } ,   // bit 26 reserved
       { "x"        , "Reserved" } ,   // bit 27 reserved
-      { "x"        , "Reserved" } ,   // bit 28 reserved
-      { "x"        , "Reserved" } ,   // bit 29 reserved
-      { "x"        , "Reserved" } ,   // bit 30 reserved
+      { "SNPGCI"   , "SNP get command info host command" } ,   // bit 28
+      { "INSRMP"   , "RMP init with non-segmented RMP" } ,     // bit 29
+      { "ISGRMP"   , "RMP init with segmented RMP" } ,         // bit 30
       { "x"        , "Reserved" } };  // bit 31 reserved
 private final static String[][] DECODER_EAX_SUBFUNCTION_1 =
     { { "CPUIDRQ"   , "CPUID request guest SNP message"         } ,
